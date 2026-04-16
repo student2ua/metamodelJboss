@@ -1,5 +1,11 @@
 # Metamodel + JBoss6
+- java 1.6
+- JBoss 6.1f    JBoss AS 6.1.0.Final (Community): This version includes Hibernate [3.6.6.Final](https://docs.hibernate.org/orm/3.6/quickstart/en-US/html_single/).
+- [hibernate 4.3](https://docs.hibernate.org/orm/4.3/quickstart/en-US/html_single/)
+
 в консоли `mvn -X compile`, через Идею не работает
+` mvn -X package  -Dmaven.test.skip=true`
+
 ### Решение
 #### В IDEA включить annotation processing вручную:
 Settings → Build, Execution, Deployment → Compiler → Annotation Processors
